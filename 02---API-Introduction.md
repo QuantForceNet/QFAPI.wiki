@@ -11,4 +11,10 @@ You can mix API usage or interactive usage in the portal.
 
 For example you can use the portal create a project and use the deployement from the API. You can mix beetween API and interactive action at will.
 
+Have a look at the C# example, it's quite simple with a lot of comments. Reading should be easy for everyone.
 
+[C# Example](../../blob/master/CSharp/Example1/Program.cs)
+
+Also available the Open API Swagger
+
+http://portal.quantforce.net/swagger/index.html
