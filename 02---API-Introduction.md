@@ -18,3 +18,10 @@ Have a look at the C# example, it's quite simple with a lot of comments. Reading
 Also available the Open API Swagger
 
 http://portal.quantforce.net/swagger/index.html
+
+
+##  Dependency of your projects with APIs
+
+QuantDisqovery and QuantModeling are tools for data scientist. They produce binning and score cards (in json). This mean once you get the results there is no longer any dependency with QuantDisqovery and QuantModeling.
+
+There is only a dependency if you choose to use deployment API to avoid to write deployment it yourself.
