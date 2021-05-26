@@ -1,1 +1,1 @@
-Welcome to the QFAPI wiki!
+[Go to home page](01-Quantforce-products)
